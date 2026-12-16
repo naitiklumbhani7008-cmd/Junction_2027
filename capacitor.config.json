@@ -1,0 +1,8 @@
+{
+  "appId": "com.smartpark.nagpur",
+  "appName": "Smart Park",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
