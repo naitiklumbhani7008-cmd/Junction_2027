@@ -1,0 +1,23 @@
+{
+  "name": "Smart Park — Smart Parking in Nagpur",
+  "short_name": "Smart Park",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#304bb5",
+  "description": "Smart Park helps you find available side-lane parking in Nagpur, navigate to a space, and register your parking session.",
+  "icons": [
+    {
+      "src": "/smart-park-mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/smart-park-mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
